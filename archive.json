@@ -1,0 +1,64 @@
+{
+  "accepted_development": false,
+  "archive_only": true,
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d276c7d76437db56eae2d09536091bcdcd48d30c3b14b67be5b2825cc494a55f",
+  "files": [
+    {
+      "git_blob": "fb9c7239e8807d94d2d2ee395620d353be2ef69a",
+      "mode": "100644",
+      "path": "cairn.py",
+      "sha256": "8b8f526faa7ba3539511ca9af9c18c67735130e2eee813b4a7ea50d1ffdaab93",
+      "size": 23452
+    },
+    {
+      "git_blob": "8f547c4135f6a8d69d8fa692657d25e66902efdd",
+      "mode": "100755",
+      "path": "run.sh",
+      "sha256": "14a84553995948309fbfdfd013d05c620217eeba2d5d52d9dc541ec1644d279c",
+      "size": 398
+    },
+    {
+      "git_blob": "44d825bb531849ec09234adadd84ddb63093c4e0",
+      "mode": "100644",
+      "path": "tool.json",
+      "sha256": "3957b2c380364e68ead78607f475b8ff72dfb9149c6dd3853e7e12796105b2b5",
+      "size": 109
+    }
+  ],
+  "kind": "historical_source_archive",
+  "native_development_id_available": false,
+  "native_development_receipt_available": false,
+  "official_evaluation_eligible": false,
+  "original_attempt": {
+    "adapter": "NVIDIA NIM on Lawrencium",
+    "agent_process_status": "timeout",
+    "base_commit": "cccae2fd526b01456fb438994d0407313eb9e878",
+    "category": "msa",
+    "development_receipt_status": "invalid_submission",
+    "evaluation_status": "not_run",
+    "files_excluded": 0,
+    "model": "GLM-5.3-Flash",
+    "opencode": "1.19.5",
+    "provider_model_id": "z-ai/glm-5.3-flash",
+    "reasoning_effort": "max",
+    "scope": "compatibility_probe",
+    "slurm_job_id": "28267950",
+    "slurm_state": "FAILED",
+    "slurm_task": "28259739_18",
+    "source_status": "rejected_snapshot",
+    "source_validation_error": "missing_notes_md"
+  },
+  "original_source": {
+    "artifact_index_sha256": "bfa3469b30876eec1129cfb23c8ce3bec82174113e9de69ebb58372378aa40ca",
+    "attempts_sha256": "4d19319864f163286bf0d84e7aa0d68fd117fe3011c9d5a24e4dee55a213e13a",
+    "branch": "feat/reporting-schema-shiqi",
+    "commit": "9435b4a2b8c546cd2694dde8c8150bf7f10daa7d",
+    "git_tree": "b54227b3c029cd8a6a1e97c21e04edfdaf706b8a",
+    "path": "analysis/reporting/results/nvidia-nim-20261128-lawrencium/tools/glm/msa",
+    "repository": "NeLLi-team/biocode-arena"
+  },
+  "ranking_eligible": false,
+  "schema_version": 1,
+  "source_anchor": "Shiqi reporting branch snapshot only"
+}
